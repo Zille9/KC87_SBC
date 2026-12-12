@@ -31,7 +31,7 @@ Diese Kurzreferenz fasst die Steuerungstasten, Grafikmodi, Speicheraufteilung un
 
 #### Beispielprogramm für `320 × 192` KRT-Vollgrafik
 ```basic
-10 CALL -29344
+10 REM GRAFIKMODUL MIT F3 AKTIVIEREN
 20 SCREEN 1:GCLS
 30 LINE(0,0)-(319,191)
 40 CIRCLE(160,96),85
