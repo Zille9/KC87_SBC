@@ -10,7 +10,9 @@ Diese Kurzreferenz fasst die Steuerungstasten, Grafikmodi, Speicheraufteilung un
 | :--- | :--- | :--- |
 | **`F6`** | **16-Farben-Umbau / Blinken** | Wechselt zwischen den originalen 8 Vordergrundfarben mit Blink-Bit (`Bit 7`) und dem 16-Farben-Umbau ohne Blinken. |
 | **`F7`** | **CPU-Takt (Turbo)** | Schaltet zwischen Originaltakt (~2,45 MHz) und Turbomodus (~5,8 MHz) um. |
-| **`F8`** | **Grafikmodus wählen** | Wechselt zwischen:<br>• **Modus 0**: Standard-Textmodus (`40 × 24` Zeichen)<br>• **Modus 1**: Robotron-Grafikmodul (`256 × 192` Pixel, Flash-ROM `GRAF`)<br>• **Modus 2**: KRT-Vollgrafikkarte (`320 × 192` Pixel, `GRAFP` im RAM) |
+| **`F8`** | **Grafikmodus wählen** | Wechselt zwischen:<br>• **Modus 0**: Standard-Textmodus (`40 × 24` Zeichen)<br>• **Modus 1**: Robotron-Grafikmodul (`256 × 192` Pixel, Flash-ROM `GRAF`)<br>• 
+| **`F4`** | **Megarom     wählen** | aktiviert den 3,5MB Megarom |
+**Modus 2**: KRT-Vollgrafikkarte (`320 × 192` Pixel, `GRAFP` im RAM) |
 | **`F9`** | **Hexmonitor** | Öffnet die Speicheransicht zur direkten Kontrolle von RAM, ROM und Video-RAM. |
 | **`Shift + F10`** | **Kaltstart / Reset** | Setzt den KC 87 komplett zurück. |
 | **`F12`** | **SD-Karten-Menü** | Lädt `.TAP`-, `.KCC`- oder `.COM`-Dateien direkt von der SD-Karte. |
