@@ -2,8 +2,8 @@
 
 Diese Kurzreferenz fasst die Steuerungstasten, Grafikmodi, Speicheraufteilung und HC-BASIC-Grafikbefehle des **ESP32-KC-87 Emulators** (inklusive Robotron-Grafikmodul `GRAF` und KRT-Vollgrafikkarte `GRAFP`) zusammen.
 
-[
-](https://github.com/Zille9/KC87_SBC/edit/main/Readme.md#:~:text=MEGAROM.jpg)
+
+
 ---
 
 ## 1. Steuerungstasten (`F6–F12`)
