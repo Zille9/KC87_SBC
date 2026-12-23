@@ -40,7 +40,7 @@ Diese Kurzreferenz fasst die Steuerungstasten, Grafikmodi, Speicheraufteilung un
 40 CIRCLE(160,96),85
 50 GOTO 50
 ```
-
+![Screenshot](Screenshots/GRAPH2.jpg?raw=true)
 ---
 
 ## 3. HC-BASIC-Grafikbefehle (`GRAF` & `GRAFP`)
