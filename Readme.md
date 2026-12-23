@@ -58,10 +58,12 @@ Diese Kurzreferenz fasst die Steuerungstasten, Grafikmodi, Speicheraufteilung un
 | **`ZERO x, y`** | Setzt den Koordinatenursprung auf `(x, y)`. |
 | **`SCALE sx, sy`** | Setzt die Skalierungsfaktoren für X- und Y-Achse. |
 
+![Screenshot](Screenshots/EXPLORER.jpg?raw=true)
 ---
-
 ## 4. Technische Architektur (Kurzübersicht)
 
 * **Robotron-Grafikzusatz (`Modus 1`)**: `6 KB` Grafik-RAM (`gfx_vram[0x1800]`), gesteuert über I/O-Ports `0xB8..0xBB`, schreibgeschütztes Treiber-ROM ab `0x8E60`.
 * **KRT-Vollgrafikkarte (`Modus 2`)**: `8 KB` Grafik-RAM (`krt_vram[0x2000]`) in 8 verschachtelten Scanline-Bänken (`BWS-G 1..8`, `Bit 0..2` von `Port 0xB8`), eingeblendet im Adressbereich `0xEC00..0xEFBF` (Systembereich `0xEFC0..0xEFFF` bleibt im Haupt-VRAM geschützt). Farbattributierung erfolgt direkt über den KC-87-Farbspeicher `0xE800..0xEBBF`.
 * **Treiber `GRAFP`**: Liegt im beschreibbaren RAM `0x8D60..0xA7FF`, damit interne Arbeitsvariablen (`g_bitmask_y`, `g_memptr`, `atrib`) während der Laufzeit aktualisiert werden können.
+
+![Screenshot](Screenshots/SPIEL.jpg?raw=true)
