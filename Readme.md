@@ -30,7 +30,6 @@ Diese Kurzreferenz fasst die Steuerungstasten, Grafikmodi, Speicheraufteilung un
 ### Modus 2: KRT-Vollgrafikkarte / Pohlers-Grafik (`320 × 192` Pixel)
 1. Mit **`F8`** auf **Modus 2** schalten (`grafp_rom_bin` wird ins beschreibbare RAM `0x8D60..0xA7FF` kopiert).
 2. **`BASIC`** starten und bei `MEMORY END?` den Wert **`35840`** (`0x8C00`) eingeben.
-3. Im Programm oder Direktmodus **`CALL -29344`** (`0x8D60`) ausführen, um `GRAFP` zu initialisieren.
 
 #### Beispielprogramm für `320 × 192` KRT-Vollgrafik
 ```basic
